@@ -1,0 +1,20 @@
+[
+  {
+    "type": "heading",
+    "defaultValue": "LIFX Client"
+  },
+  {
+    "type": "input",
+    "messageKey": "LIFX_TOKEN",
+    "label": "LIFX API Token",
+    "description": "Get your token from cloud.lifx.com/settings",
+    "attributes": {
+      "placeholder": "Paste your token here",
+      "limit": 200
+    }
+  },
+  {
+    "type": "submit",
+    "defaultValue": "Save"
+  }
+]
